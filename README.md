@@ -4,11 +4,11 @@
 
 Modern HR employee portal — daily logs, tasks, polls, resources, and an AI assistant. Built with Next.js, Firebase, and Tailwind CSS.
 
-[![Build](https://img.shields.io/badge/build-Automated-22c55e?logo=githubactions&logoColor=white)](https://github.com/Viraj0001166/Taliyo-Employe-Tracker/actions)
+[![Build](https://img.shields.io/badge/build-Automated-22c55e?logo=githubactions&logoColor=white)](https://github.com/virajverse/Taliyo-Employe-Tracker/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0ea5e9.svg)](#-license)
-[![Stars](https://img.shields.io/github/stars/Viraj0001166/Taliyo-Employe-Tracker?style=social)](https://github.com/Viraj0001166/Taliyo-Employe-Tracker/stargazers)
-[![Issues](https://img.shields.io/github/issues/Viraj0001166/Taliyo-Employe-Tracker?color=ef4444)](https://github.com/Viraj0001166/Taliyo-Employe-Tracker/issues)
-[![PRs](https://img.shields.io/github/issues-pr/Viraj0001166/Taliyo-Employe-Tracker?color=8b5cf6)](https://github.com/Viraj0001166/Taliyo-Employe-Tracker/pulls)
+[![Stars](https://img.shields.io/github/stars/virajverse/Taliyo-Employe-Tracker?style=social)](https://github.com/virajverse/Taliyo-Employe-Tracker/stargazers)
+[![Issues](https://img.shields.io/github/issues/virajverse/Taliyo-Employe-Tracker?color=ef4444)](https://github.com/virajverse/Taliyo-Employe-Tracker/issues)
+[![PRs](https://img.shields.io/github/issues-pr/virajverse/Taliyo-Employe-Tracker?color=8b5cf6)](https://github.com/virajverse/Taliyo-Employe-Tracker/pulls)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-10b981.svg)](#-contributing)
 
   </div>
@@ -67,7 +67,7 @@ Taliyo Employee Tracker is a unified employee portal that streamlines day-to-day
 
 1) Clone the repo
 ```bash
-git clone https://github.com/Viraj0001166/Taliyo-Employe-Tracker.git
+git clone https://github.com/virajverse/Taliyo-Employe-Tracker.git
 cd Taliyo-Employe-Tracker
 ```
 
